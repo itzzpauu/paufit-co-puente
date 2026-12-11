@@ -24,7 +24,7 @@
     }
     for(var j=0;j<vistas.length&&tam<40000;j++){l[vistas[j][0]]=vistas[j][1];n++;tam+=vistas[j][0].length+vistas[j][1].length;}
     var c={};
-    (document.cookie||'').split('; ').forEach(function(p){var x=p.indexOf('=');if(x<1)return;var k=p.slice(0,x);if(/^(pfb24|pf_lang)$/.test(k)){c[k]=p.slice(x+1);n++;}});
+    (document.cookie||'').split('; ').forEach(function(p){var x=p.indexOf('=');if(x<1)return;var k=p.slice(0,x);if(/^(pfb24|pf_lang|FCCDCF|FCNEC)$/.test(k)){c[k]=p.slice(x+1);n++;}});
     if(n){
       var s=btoa(unescape(encodeURIComponent(JSON.stringify({l:l,c:c})))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
       hash=(hash&&hash!=='#'?hash+'&':'#')+'pfm='+s;

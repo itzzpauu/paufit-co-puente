@@ -1,0 +1,4 @@
+Registros de paufit.co en Hostinger ANTES del cambio (11-dic-2026 ~21:00). Para volver atrás, dejar solo estos dos así:
+A      @    23.227.38.65         TTL 14400   (Shopify)
+CNAME  www  shops.myshopify.com  TTL 14400   (Shopify)
+Lo demás (MX, TXT, DKIM, app=76.76.21.21 Vercel, cuenta, send, autodiscover...) NO se toca.

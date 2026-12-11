@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pau Fit</title>
+<link rel="canonical" href="https://paufit.com/">
+<script>
+/* Puente paufit.co -> paufit.com (11-dic-2026).
+   Lee el progreso de los retos guardado en este navegador con el dominio viejo
+   y lo pasa a paufit.com en el fragmento (#pfm=...), que nunca llega a ningún servidor. */
+(function(){
+  var dest='https://paufit.com'+location.pathname+location.search;
+  var hash=location.hash||'';
+  try{
+    var fuera=/^(foxify:|ba_msg|_|goog|google|adsbygoogle|IABUSPrivacy|brilla24-prueba|pf-migrado)/i;
+    var l={},n=0,tam=0,vistas=[];
+    for(var i=0;i<localStorage.length;i++){
+      var k=localStorage.key(i); if(!k||fuera.test(k)) continue;
+      var v=localStorage.getItem(k); if(v==null||v.length>4000) continue;
+      if(/^vista-/.test(k)){vistas.push([k,v]);continue;}
+      l[k]=v; n++; tam+=k.length+v.length;
+    }
+    for(var j=0;j<vistas.length&&tam<40000;j++){l[vistas[j][0]]=vistas[j][1];n++;tam+=vistas[j][0].length+vistas[j][1].length;}
+    var c={};
+    (document.cookie||'').split('; ').forEach(function(p){var x=p.indexOf('=');if(x<1)return;var k=p.slice(0,x);if(/^(pfb24|pf_lang)$/.test(k)){c[k]=p.slice(x+1);n++;}});
+    if(n){
+      var s=btoa(unescape(encodeURIComponent(JSON.stringify({l:l,c:c})))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+      hash=(hash&&hash!=='#'?hash+'&':'#')+'pfm='+s;
+    }
+  }catch(e){}
+  location.replace(dest+hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://paufit.com/"></noscript>
+</head>
+<body style="font-family:-apple-system,system-ui,sans-serif;text-align:center;padding:40px 20px;color:#333">
+<p>Cargando Pau Fit…</p>
+<p><a href="https://paufit.com/">Entrar a paufit.com</a></p>
+</body>
+</html>
